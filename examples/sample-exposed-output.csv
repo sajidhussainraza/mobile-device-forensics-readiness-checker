@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,forensic-program-1,acquisition_methods_defined,Acquisition methods not defined,Ad-hoc extraction loses volatile mobile data.,"Define logical, filesystem and physical acquisition paths.",48.5,D,UNGUARDED
+critical,forensic-program-2,encryption_handling_planned,Device encryption not planned for,Locked encrypted phones block late improvisation.,Plan lawful unlock and key-escrow handling.,48.5,D,UNGUARDED
+critical,forensic-program-3,acquisition_methods_defined,Acquisition methods not defined,Ad-hoc extraction loses volatile mobile data.,"Define logical, filesystem and physical acquisition paths.",48.5,D,UNGUARDED
+high,forensic-program-1,legal_authority_checked,Legal authority not checked,Unlawful mobile searches taint every finding.,"Verify consent, warrant or policy authority first.",48.5,D,UNGUARDED
+high,forensic-program-1,tools_validated,Forensic tools not validated,Unvalidated tools produce contestable results.,Validate tools on known test devices.,48.5,D,UNGUARDED
+high,forensic-program-2,cloud_data_scope_defined,Cloud-data scope not defined,Synced cloud copies widen or miss the evidence.,Define cloud backup and synced-app scope.,48.5,D,UNGUARDED
+high,forensic-program-3,legal_authority_checked,Legal authority not checked,Unlawful mobile searches taint every finding.,"Verify consent, warrant or policy authority first.",48.5,D,UNGUARDED
+high,forensic-program-3,tools_validated,Forensic tools not validated,Unvalidated tools produce contestable results.,Validate tools on known test devices.,48.5,D,UNGUARDED
+medium,forensic-program-1,app_artifact_coverage,App artifact coverage unknown,Chat and agent apps hide key artifacts.,Maintain per-app artifact coverage notes.,48.5,D,UNGUARDED
+medium,forensic-program-2,evidence_storage_secure,Evidence storage not secure,Mobile images contain a whole private life.,Store images encrypted with audited access.,48.5,D,UNGUARDED
+medium,forensic-program-3,app_artifact_coverage,App artifact coverage unknown,Chat and agent apps hide key artifacts.,Maintain per-app artifact coverage notes.,48.5,D,UNGUARDED
+low,forensic-program-2,readiness_drilled,Mobile readiness never drilled,First real phone should not be the first attempt.,Drill mobile acquisition twice a year.,48.5,D,UNGUARDED

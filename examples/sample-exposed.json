@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "forensic_programs": [
+    {
+      "id": "forensic-program-1",
+      "criticality": "critical",
+      "acquisition_methods_defined": false,
+      "encryption_handling_planned": true,
+      "legal_authority_checked": false,
+      "cloud_data_scope_defined": true,
+      "tools_validated": false,
+      "evidence_storage_secure": true,
+      "app_artifact_coverage": false,
+      "readiness_drilled": true
+    },
+    {
+      "id": "forensic-program-2",
+      "criticality": "high",
+      "acquisition_methods_defined": true,
+      "encryption_handling_planned": false,
+      "legal_authority_checked": true,
+      "cloud_data_scope_defined": false,
+      "tools_validated": true,
+      "evidence_storage_secure": false,
+      "app_artifact_coverage": true,
+      "readiness_drilled": false
+    },
+    {
+      "id": "forensic-program-3",
+      "criticality": "medium",
+      "acquisition_methods_defined": false,
+      "encryption_handling_planned": true,
+      "legal_authority_checked": false,
+      "cloud_data_scope_defined": true,
+      "tools_validated": false,
+      "evidence_storage_secure": true,
+      "app_artifact_coverage": false,
+      "readiness_drilled": true
+    }
+  ]
+}

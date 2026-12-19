@@ -1,0 +1,50 @@
+Mobile Device Forensics Readiness Checker
+=========================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - forensic-program-1: 46.0/100 (critical)
+  - forensic-program-2: 54.0/100 (high)
+  - forensic-program-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] forensic-program-1: Acquisition methods not defined
+  Ad-hoc extraction loses volatile mobile data.
+  Fix: Define logical, filesystem and physical acquisition paths.
+[CRITICAL] forensic-program-2: Device encryption not planned for
+  Locked encrypted phones block late improvisation.
+  Fix: Plan lawful unlock and key-escrow handling.
+[CRITICAL] forensic-program-3: Acquisition methods not defined
+  Ad-hoc extraction loses volatile mobile data.
+  Fix: Define logical, filesystem and physical acquisition paths.
+[HIGH] forensic-program-1: Legal authority not checked
+  Unlawful mobile searches taint every finding.
+  Fix: Verify consent, warrant or policy authority first.
+[HIGH] forensic-program-1: Forensic tools not validated
+  Unvalidated tools produce contestable results.
+  Fix: Validate tools on known test devices.
+[HIGH] forensic-program-2: Cloud-data scope not defined
+  Synced cloud copies widen or miss the evidence.
+  Fix: Define cloud backup and synced-app scope.
+[HIGH] forensic-program-3: Legal authority not checked
+  Unlawful mobile searches taint every finding.
+  Fix: Verify consent, warrant or policy authority first.
+[HIGH] forensic-program-3: Forensic tools not validated
+  Unvalidated tools produce contestable results.
+  Fix: Validate tools on known test devices.
+[MEDIUM] forensic-program-1: App artifact coverage unknown
+  Chat and agent apps hide key artifacts.
+  Fix: Maintain per-app artifact coverage notes.
+[MEDIUM] forensic-program-2: Evidence storage not secure
+  Mobile images contain a whole private life.
+  Fix: Store images encrypted with audited access.
+[MEDIUM] forensic-program-3: App artifact coverage unknown
+  Chat and agent apps hide key artifacts.
+  Fix: Maintain per-app artifact coverage notes.
+[LOW] forensic-program-2: Mobile readiness never drilled
+  First real phone should not be the first attempt.
+  Fix: Drill mobile acquisition twice a year.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

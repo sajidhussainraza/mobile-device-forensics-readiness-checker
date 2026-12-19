@@ -1,0 +1,125 @@
+{
+  "tool": "mobile-device-forensics-readiness-checker",
+  "version": "1.0.0",
+  "title": "Mobile Device Forensics Readiness Checker",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "forensic-program-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "forensic-program-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "forensic-program-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "forensic-program-1",
+      "id": "acquisition_methods_defined",
+      "title": "Acquisition methods not defined",
+      "detail": "Ad-hoc extraction loses volatile mobile data.",
+      "fix": "Define logical, filesystem and physical acquisition paths."
+    },
+    {
+      "severity": "critical",
+      "subject": "forensic-program-2",
+      "id": "encryption_handling_planned",
+      "title": "Device encryption not planned for",
+      "detail": "Locked encrypted phones block late improvisation.",
+      "fix": "Plan lawful unlock and key-escrow handling."
+    },
+    {
+      "severity": "critical",
+      "subject": "forensic-program-3",
+      "id": "acquisition_methods_defined",
+      "title": "Acquisition methods not defined",
+      "detail": "Ad-hoc extraction loses volatile mobile data.",
+      "fix": "Define logical, filesystem and physical acquisition paths."
+    },
+    {
+      "severity": "high",
+      "subject": "forensic-program-1",
+      "id": "legal_authority_checked",
+      "title": "Legal authority not checked",
+      "detail": "Unlawful mobile searches taint every finding.",
+      "fix": "Verify consent, warrant or policy authority first."
+    },
+    {
+      "severity": "high",
+      "subject": "forensic-program-1",
+      "id": "tools_validated",
+      "title": "Forensic tools not validated",
+      "detail": "Unvalidated tools produce contestable results.",
+      "fix": "Validate tools on known test devices."
+    },
+    {
+      "severity": "high",
+      "subject": "forensic-program-2",
+      "id": "cloud_data_scope_defined",
+      "title": "Cloud-data scope not defined",
+      "detail": "Synced cloud copies widen or miss the evidence.",
+      "fix": "Define cloud backup and synced-app scope."
+    },
+    {
+      "severity": "high",
+      "subject": "forensic-program-3",
+      "id": "legal_authority_checked",
+      "title": "Legal authority not checked",
+      "detail": "Unlawful mobile searches taint every finding.",
+      "fix": "Verify consent, warrant or policy authority first."
+    },
+    {
+      "severity": "high",
+      "subject": "forensic-program-3",
+      "id": "tools_validated",
+      "title": "Forensic tools not validated",
+      "detail": "Unvalidated tools produce contestable results.",
+      "fix": "Validate tools on known test devices."
+    },
+    {
+      "severity": "medium",
+      "subject": "forensic-program-1",
+      "id": "app_artifact_coverage",
+      "title": "App artifact coverage unknown",
+      "detail": "Chat and agent apps hide key artifacts.",
+      "fix": "Maintain per-app artifact coverage notes."
+    },
+    {
+      "severity": "medium",
+      "subject": "forensic-program-2",
+      "id": "evidence_storage_secure",
+      "title": "Evidence storage not secure",
+      "detail": "Mobile images contain a whole private life.",
+      "fix": "Store images encrypted with audited access."
+    },
+    {
+      "severity": "medium",
+      "subject": "forensic-program-3",
+      "id": "app_artifact_coverage",
+      "title": "App artifact coverage unknown",
+      "detail": "Chat and agent apps hide key artifacts.",
+      "fix": "Maintain per-app artifact coverage notes."
+    },
+    {
+      "severity": "low",
+      "subject": "forensic-program-2",
+      "id": "readiness_drilled",
+      "title": "Mobile readiness never drilled",
+      "detail": "First real phone should not be the first attempt.",
+      "fix": "Drill mobile acquisition twice a year."
+    }
+  ]
+}
